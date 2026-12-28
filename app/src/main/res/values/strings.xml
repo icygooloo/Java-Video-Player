@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Pro Video Player</string>
+    <string name="no_video_selected">No video selected</string>
+    <string name="add_videos">Add Videos</string>
+    <string name="playlist">Playlist</string>
+    <string name="empty_playlist">No videos in playlist.\nTap \'Add Videos\' to select videos from storage.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="default_time">00:00</string>
+    <string name="default_remaining">-00:00</string>
+    <string name="permission_required">Notification permission is recommended for background playback controls.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="clear_playlist">Clear Playlist</string>
+    <string name="unsupported_format">Error loading video. Format may be unsupported or file missing.</string>
+    <string name="playing_now">Now Playing</string>
+</resources>
